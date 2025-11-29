@@ -1,0 +1,17 @@
+<div class="random-container">
+  <button (click)="draw()">Losuj liczbę</button>
+
+  @if (drawnNumber !== null) {
+    <div class="result">
+      <p class="number">Wylosowana liczba: {{ drawnNumber }}</p>
+
+      @if (isLowerHalf()) {
+        <p class="lower-half">dolna połowa wartości</p>
+      }
+
+      @if (isUpperHalf()) {
+        <p class="upper-half">górna połowa wartości</p>
+      }
+    </div>
+  }
+</div>

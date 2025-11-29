@@ -1,0 +1,12 @@
+button {
+  padding: 10px;
+  margin: 10px;
+}
+
+.lower-half {
+  color: green;
+}
+
+.upper-half {
+  color: red;
+}
