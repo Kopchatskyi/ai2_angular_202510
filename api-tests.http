@@ -1,0 +1,67 @@
+@baseUrl = http://localhost:52861/todos
+
+### GET list of tasks
+GET {{baseUrl}}/
+Accept: application/json
+
+### GET list of non-comleted tasks
+GET {{baseUrl}}/?completed=false
+Accept: application/json
+
+### GET list of comleted tasks
+GET {{baseUrl}}/?completed=true
+Accept: application/json
+
+### GET list of archived tasks
+GET {{baseUrl}}/?archived=false
+Accept: application/json
+
+### GET list of tasks sorted by ID ASC
+GET {{baseUrl}}/?_sort=id&_order=asc
+Accept: application/json
+
+### GET list of tasks sorted by ID DESC
+GET {{baseUrl}}/?_sort=id&_order=desc
+Accept: application/json
+
+### GET single task
+GET {{baseUrl}}/1
+Accept: application/json
+
+### POST new task
+POST {{baseUrl}}/
+Content-Type: application/json
+
+{
+  "title": "kv53861",
+  "deadline": "2024-12-20",
+  "completed": false,
+  "archived": false
+}
+
+### PUT update task
+PUT {{baseUrl}}/6988
+Content-Type: application/json
+
+{
+  "title": "kv53861",
+  "deadline": "2024-12-20",
+  "completed": true,
+  "archived": false
+}
+
+### PUT update task
+PUT {{baseUrl}}/6988
+Content-Type: application/json
+
+{
+  "title": "kv53861",
+  "deadline": "2024-12-20",
+  "completed": true,
+  "archived": true
+}
+
+
+### DELETE task
+DELETE {{baseUrl}}/3
+Content-Type: application/json
